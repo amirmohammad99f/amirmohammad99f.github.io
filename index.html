@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amirmohammad Fakour · AI Engineer</title>
+<meta name="description" content="Amirmohammad Fakour’s AI engineering portfolio, graduate research on retrieval, and software projects.">
+<link rel="icon" href="assets/images/mark.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+<header><div class="page bar">
+<a class="brand" href="#top" aria-label="Amirmohammad Fakour, home"><img src="assets/images/mark.svg" alt="" width="47" height="32"></a>
+<nav aria-label="Page sections"><a href="#about" aria-current="location">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#resume">Résumé</a></nav>
+<button id="theme" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" class="moon"><path d="M20.9 13A9 9 0 0 1 11 3a9 9 0 1 0 9.9 10Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+</div></header>
+<main class="page">
+<section id="about">
+<div class="identity">
+<div class="heading"><h1>Amirmohammad Fakour<span>.</span></h1>
+<p class="title">AI Engineer</p></div>
+<div class="portrait"><img src="assets/images/portrait.webp" alt="Amirmohammad Fakour" width="158" height="158"></div>
+<div class="actions">
+<a href="documents/Amirmohammad-Fakour-CV.pdf" download class="download"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download CV</a>
+<a class="view" href="documents/Amirmohammad-Fakour-CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10L13 3Zm0 0v7h7M8 14h8m-8 3.5h5"/></svg>View CV</a>
+</div>
+</div>
+<h2>About</h2>
+<p class="bio">I’m a master’s student in Data Science at <strong>Ferdowsi University of Mashhad</strong>. I started out building backends with Django. Now I study how language models find evidence for complex questions.</p>
+<p class="bio">For my thesis, I’m building <a href="#research">NEO-RAG</a> to study when a model should keep searching and when it has enough information to answer.</p>
+</section>
+<section id="projects">
+<h2>Selected Projects</h2>
+
+<details>
+  <summary>
+    <img src="assets/images/projects/retrieval.svg" alt="" width="156" height="111">
+    <span class="summary-copy">
+      <span class="project-name">NEO-RAG</span>
+      <span class="desc">A retrieval system that weighs the value of more evidence against the cost of another search.</span>
+      <span class="tags">Python <i>·</i> PyTorch <i>·</i> RAG <i>·</i> LLMs</span>
+    </span>
+    <span class="plus" aria-hidden="true"></span>
+  </summary>
+  <div class="project-panel">
+    <div class="more">
+      <p>I compare retrieval strategies on the same multi-hop questions from 2WikiMultiHopQA. I track answer quality alongside token use to see when extra context helps.</p>
+      <a href="#research">Read about the research</a>
+    </div>
+  </div>
+</details>
+
+<details>
+  <summary>
+    <img src="assets/images/projects/bayes.svg" alt="" width="156" height="111">
+    <span class="summary-copy">
+      <span class="project-name">Bayesian Delivery Agent</span>
+      <span class="desc">A delivery agent that updates its route as it discovers obstacles and new information about packages.</span>
+      <span class="tags">Python <i>·</i> Bayesian inference <i>·</i> Planning</span>
+    </span>
+    <span class="plus" aria-hidden="true"></span>
+  </summary>
+  <div class="project-panel">
+    <div class="more">
+      <p>For an advanced AI course, I implemented a Bayesian agent in a delivery simulator. I tested how it handled blocked routes and limited battery power, then compared its decisions with and without full information about the environment.</p>
+    </div>
+  </div>
+</details>
+</section>
+<section id="research">
+<h2>Research</h2>
+<div class="row"><h3>When should a language model stop searching?</h3><span class="meta">Master’s thesis</span></div>
+<p class="prose">Some questions require linking facts across several documents. Each search can fill a gap, but it also adds tokens to the model’s input. In NEO-RAG, I’m studying this trade-off as a constrained Markov decision process with a fixed limit on the number of steps.</p>
+<p class="prose">I’m comparing the approach with S2G-RAG and DynaKRAG to find out which questions benefit from another search.</p>
+</section>
+<section id="resume">
+<h2>Experience</h2>
+<div class="row"><h3>Backend Developer</h3><span class="meta">~1 year</span></div>
+<p class="prose">I developed web applications with Python and Django and worked with PostgreSQL and Docker.</p>
+<h2>Education</h2>
+<div class="row"><h3>Ferdowsi University of Mashhad</h3><span class="meta">In progress</span></div>
+<p class="prose">M.Sc. in Data Science</p>
+<h2>Skills</h2>
+<dl><dt>AI &amp; machine learning</dt><dd>PyTorch, Transformers, retrieval-augmented generation, Bayesian inference</dd><dt>Backend</dt><dd>Python, Django, PostgreSQL, Docker</dd></dl>
+</section>
+</main>
+<footer class="page"><span>© 2026 Amirmohammad Fakour</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
